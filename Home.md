@@ -21,7 +21,7 @@ To make the modpack check for updates, you need to make some adjustments in the 
 
 <br><br><br><br><br><br><br><br>
 
-<p><b>2. Type down all the information you copied in the config file.</b></p>
+<p><b>2. Type down all the information you copied in the config file in this directory: ("config/packmger/client-config.toml")</b></p>
 
 <p><b>| Config file</b></p>
 <img align="left" src="https://i.imgur.com/EWNGo0Q.png">
@@ -36,7 +36,7 @@ To make the modpack check for updates, you need to make some adjustments in the 
 
 <h1>Others</h1>
 
-<p><b> 1. You need to assign a unique identifier in the config file.</b></p>
+<p><b> 1. You need to assign a unique identifier in the config file in this directory: ("config/packmger/client-config.toml")</b></p>
 <p><b>| Identifier</b></p>
 <img align="left" src="https://i.imgur.com/JmB2FwE.png">
 
