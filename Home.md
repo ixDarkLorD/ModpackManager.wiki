@@ -2,7 +2,7 @@
 <p align="center"> <img src="https://i.imgur.com/ivZmgtA.png">
 <hr>
 <p align="center">Modpack Manager has compatibility with the FancyMenu mod! You can use all features with a more customized and styled menu. For more information</p>
-<h2 align="center"><a href="https://github.com/ixDarkLorD/Modpack_Manager/wiki/FancyMenu-Compatibility">FancyMenu Compatibility </a></h2>
+<h2 align="center"><a href="https://github.com/ixDarkLorD/ModpackManager/wiki/FancyMenu-Compatibility">FancyMenu Compatibility </a></h2>
 <hr>
 
 <h1>Getting Started</h1>
