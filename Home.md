@@ -7,7 +7,7 @@
 
 <h1>Getting Started</h1>
 
-To make the modpack check for updates, you need to make some adjustments in the config file. There are two ways to check for the new updates in your modpack! If the modpack is on Curseforge, It will detect the recent updates automatically. If it is on other websites like Technic or ATLauncher, You need to make changes to the update manifest JSON file every time you upload an update.
+To make the modpack check for updates, you need to make some adjustments in the config file. There are two ways to check for the new updates in your modpack! If the modpack is on Curseforge, It will detect the recent updates automatically. If it is on other websites like Technic or ATLauncher, For now, Unfortunately, there is no way to detect the recent updates automatically on these websites. You have to make some changes to the manifest JSON file every time you upload an update.
 <p><em>It's easier than you think. Just by doing these three steps! You will have it all working.</em><p>
 
 <h1>Curseforge</h1>
