@@ -1,12 +1,11 @@
 <h1 align="center"> Welcome to Modpack Manager Wiki Page!
 <p align="center"> <img src="https://i.imgur.com/ivZmgtA.png">
 <hr>
+
+<h1 align="center">Getting Started</h1>
 <p align="center">Modpack Manager has compatibility with the FancyMenu mod! You can use all features with a more customized and styled menu. For more information</p>
 <h2 align="center"><a href="https://github.com/ixDarkLorD/ModpackManager/wiki/FancyMenu-Compatibility">FancyMenu Compatibility </a></h2>
-<hr><hr><hr>
-
-<h1 align="center">-=-=-=[ Getting Started ]=-=-=-</h1>
-<hr><hr><hr>
+<hr>
 
 <h1>Config File</h1>
 You can find the config file in this directory: ("config/packmger/client-config.toml")
