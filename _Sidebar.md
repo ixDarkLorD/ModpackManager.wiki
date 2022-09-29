@@ -1,5 +1,4 @@
 <h2>Modpack Manager Wiki</h2>
-<h3>| Pages</h3>
 <ul>
 <li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki">Home</a></li>
 </ul>
