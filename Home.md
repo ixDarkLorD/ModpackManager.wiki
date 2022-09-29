@@ -13,16 +13,16 @@ You can find the config file in this directory: ("config/packmger/client-config.
 <h3>| Title</h3>
 <p>There are multiple syntaxes you can use to appear in the title:</p>
 <ul>
-<li><a href="">${version}</a> = The version of the Modpack that you assigned.</li>
-<li><a href="">${mcversion}</a> = The current version of Minecraft.</li>
-<li><a href="">${gamestate}</a> = For showing the game state: In Loading Screen, Main Menu, Singleplayer, Multiplayer, Realm</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-title">${version}</a> = The version of the Modpack that you assigned.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-title">${mcversion}</a> = The current version of Minecraft.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-title">${gamestate}</a> = For showing the game state: In Loading Screen, Main Menu, Singleplayer, Multiplayer, Realm</li>
 </ul>
 
 <h3>| Version</h3>
 <p>Here you can assign the Modpack version! Assign it to any tracking numbers. But I prefer these two schemes:</p>
 <ul>
-<li><a href="">v0.0.1</a> = 3 Input tracking number, With the 'V' in the beginning.</li>
-<li><a href="">0.0.1</a> = 3 Input tracking number, Without the 'V' in the beginning.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-version">v0.0.1</a> = 3 Input tracking number, With the 'V' in the beginning.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-version">0.0.1</a> = 3 Input tracking number, Without the 'V' in the beginning.</li>
 </ul>
 
 <h3>| Identifier and Project ID or URL</h3>
@@ -39,10 +39,10 @@ for more information
 <h3>| Gamestate Visibility</h3>
 <p>This section is for choosing a specific gamestate to appear. for example:</p>
 <ul>
-<li><a href="">ALL</a> = It will change the gamestate to every screen you visit.</li>
-<li><a href="">PLAYING_MODE_AND_EXTRA</a> = This option is so that when you enter any mode in the game, It will appear in the title according to it! And It will show you more information when you access such things as Crafting Table.</li>
-<li><a href="">PLAYING_MODE_AND_PAUSE_SCREEN</a> = What it does is When you start to join the world or pause the game! It will make the gamestate change.</li>
-<li><a href="">ONLY_PLAYING_MODE</a> = It will only be changed when you start to join the world in Singleplayer, Multiplayer, or Realm.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-gamestate-visibility">ALL</a> = It will change the gamestate to every screen you visit.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-gamestate-visibility">PLAYING_MODE_AND_EXTRA</a> = This option is so that when you enter any mode in the game, It will appear in the title according to it! And It will show you more information when you access such things as Crafting Table.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-gamestate-visibility">PLAYING_MODE_AND_PAUSE_SCREEN</a> = What it does is When you start to join the world or pause the game! It will make the gamestate change.</li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-gamestate-visibility">ONLY_PLAYING_MODE</a> = It will only be changed when you start to join the world in Singleplayer, Multiplayer, or Realm.</li>
 </ul>
 
 <h3>| Startup Loading Text</h3>
