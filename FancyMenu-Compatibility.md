@@ -6,6 +6,9 @@
 <hr>
 
 <h1>Placeholders</h1>
+<b>| Modpack Title </b>
+<br><br>
+<li>It will display the modpack title.</li><br>
 <b>| Modpack Version </b>
 <br><br>
 <li>It will display your current version.</li><br>
