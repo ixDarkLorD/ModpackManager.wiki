@@ -30,7 +30,7 @@ There are two ways to check for the new updates in your modpack!
 <br>
 for more information
 <br><br><ul>
-<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki/Home/checking-function">Checking Function Section!</a></li>
+<li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#checking-function">Checking Function Section!</a></li>
 </ul>
 
 <h3>| Startup Title</h3>
