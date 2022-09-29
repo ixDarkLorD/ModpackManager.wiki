@@ -19,7 +19,7 @@ You can find the config file in this directory: ("config/packmger/client-config.
 </ul>
 
 <h3>| Version</h3>
-<p>Here you can assign the Modpack version! Assign it to any tracking numbers. But I prefer these two schemes:</p>
+<p>Here, you can assign the Modpack version! Assign it to any tracking numbers. But I prefer these two schemes:</p>
 <ul>
 <li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-version">v0.0.1</a> = 3 Input tracking number, With the 'V' in the beginning.</li>
 <li><a href="https://github.com/ixDarkLorD/ModpackManager/wiki#-version">0.0.1</a> = 3 Input tracking number, Without the 'V' in the beginning.</li>
@@ -46,9 +46,9 @@ for more information
 </ul>
 
 <h3>| Startup Loading Text</h3>
-<p>You can change the text for the loading screen gamestate. Whenever you are at the loading screen, it will appear in the title if it's enabled.</p>
+<p>You can change the text for the loading screen gamestate. Whenever you are at the loading screen, it will appear in the title if it's enabled</p>
 
-<h3>| CFU Button Behavior</h3>
+<h3>| CFU Button(Checking for Updates) Behavior</h3>
 <p>When you are on the title screen for the first time after launching the game, it will make the update check button behave according to this value. So If it sets to true, you have to press it once to check for a new update! And vice versa.</p>
 
 <hr><hr><hr>
